@@ -1,0 +1,6 @@
+{
+  "name": "Iron Horizon",
+  "description": "Real-time 3D nation war strategy and direct-control combat simulator with aircraft, armor, missiles, defenses, diplomacy, offline AI skirmish, and live multiplayer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
